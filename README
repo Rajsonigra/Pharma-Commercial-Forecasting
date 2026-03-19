@@ -1,0 +1,51 @@
+# Pharma Commercial Forecasting Portfolio
+### Raj Sonigra | Oncology Commercial Analytics
+
+Self-initiated commercial forecast models for recently approved 
+oncology assets — built using publicly available clinical, 
+epidemiological, and regulatory data.
+
+---
+
+## Models
+
+### 1. Imdelltra (Tarlatamab-dlle) — US Commercial Forecast
+**Indication:** Relapsed/Refractory SCLC (2L+)  
+**Approved:** May 2024 (Amgen)  
+
+Full 5-year US commercial forecast including:
+- Epidemiology funnel (ACS 2026 · SEER · NCCN · Flatiron Health)
+- Survival-based stock-and-flow patient cohort model
+- GTN revenue bridge (340B · Medicaid · commercial rebates)
+- Bear/Base/Bull scenario analysis
+- One-at-a-time sensitivity / tornado analysis
+- 10,000-iteration Monte Carlo simulation
+
+**Key output:** Base case 5-year net revenue $2.82B | 
+P50 = $2,743M | 80% CI = $1,838M – $3,953M
+
+---
+
+### 2. Emrelis (Telisotuzumab Vedotin) — US Demand Forecast
+**Indication:** NSCLC 2L c-Met High (EGFR-WT)  
+**Approved:** 2025 (AbbVie)  
+
+Patient flow and vial demand model including:
+- Full biomarker eligibility funnel
+- Testing rate ramp · KOL-informed market share
+- Vial demand by SKU (100mg / 20mg)
+- Monte Carlo simulation (P10/P50/P90)
+
+**Key output:** 100mg vials — P10: 13,315 | 
+P50: 16,648 | P90: 20,257 annual units
+
+---
+
+## Background
+15 months in US oncology RCM (1,000+ cases/month) — 
+direct exposure to payer policy, prior authorization, 
+and real-world treatment access across oncology indications.
+
+Data sources: ACS Cancer Facts 2026 · SEER 2023 · 
+NCCN Guidelines · Flatiron Health RWE · FDA labels · 
+Amgen/AbbVie quarterly reports
